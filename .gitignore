@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# env
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+build/
+
+# Logs
+*.log

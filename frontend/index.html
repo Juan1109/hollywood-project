@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hollywood Microtransit Dashboard</title>
+
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- Leaflet (si lo estás usando) -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <h1>Hollywood Microtransit Dashboard</h1>
+      <p>Real-time vehicle monitoring</p>
+    </div>
+
+    <div class="topbar-right">
+      <span class="pill">Status: Mock Data</span>
+      <span class="pill">Group 20</span>
+    </div>
+  </header>
+
+  <main class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Vehicles</h2>
+        <input class="search" type="text" placeholder="Search vehicle..." />
+      </div>
+
+      <div class="vehicle-list">
+        <button class="vehicle-card active">
+          <div class="vehicle-title">
+            <span class="dot green"></span>
+            <strong>Bus 01</strong>
+          </div>
+          <div class="vehicle-meta">Speed: 18 mph • Last: 10:33 PM</div>
+        </button>
+
+        <button class="vehicle-card">
+          <div class="vehicle-title">
+            <span class="dot yellow"></span>
+            <strong>Bus 02</strong>
+          </div>
+          <div class="vehicle-meta">Stopped • Last: 10:31 PM</div>
+        </button>
+
+        <button class="vehicle-card">
+          <div class="vehicle-title">
+            <span class="dot red"></span>
+            <strong>Bus 03</strong>
+          </div>
+          <div class="vehicle-meta">No signal • Last: 10:10 PM</div>
+        </button>
+      </div>
+
+      <div class="sidebar-footer">
+        <button class="btn">Center on Map</button>
+        <button class="btn btn-secondary">Show History</button>
+      </div>
+    </aside>
+
+    <section class="map-wrap">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <!-- Leaflet JS (si lo estás usando) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./map.js"></script>
+</body>
+</html>
+
