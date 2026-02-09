@@ -4,9 +4,13 @@
   "description": "Hollywood Microtransit Backend",
   "type": "module",
   "main": "server.js",
-  "scripts": {
-    "dev": "node server.js"
-  },
+  
+"scripts": {
+  "dev": "node server.js",
+  "start": "node server.js"
+},
+
+
   "dependencies": {
     "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.7",

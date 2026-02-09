@@ -2,7 +2,17 @@
 const hollywoodCenter = [26.0112, -80.1495];
 
 // 1) Crear mapa
-const map = L.map("map").setView(hollywoodCenter, 13);
+const map = L.map("map").setView([26.0112, -80.1495], 13);
+
+L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  attribution: "© OpenStreetMap"
+}).addTo(map);
+
+
+setTimeout(() => {
+  map.invalidateSize();
+}, 200);
+
 
 // 2) Cargar tiles (OpenStreetMap)
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
